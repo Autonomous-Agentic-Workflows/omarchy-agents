@@ -1,3 +1,5 @@
+> Imported copy of [omacom/omarchy](https://github.com/omacom/omarchy) by omacom, kept for reference.
+
 # Omarchy
 
 Omarchy is a beautiful, modern & opinionated Linux distribution by DHH.
